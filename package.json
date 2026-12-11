@@ -34,7 +34,7 @@
     "@inquirer/prompts": "^8.2.1",
     "@linchpinagency/commitlint-config": "^1.2.0",
     "@types/node": "^24.0.0",
-    "@vercel/detect-agent": "^1.2.4",
+    "@vercel/detect-agent": "^2.0.0",
     "commander": "^15.0.0",
     "husky": "^9.1.7",
     "picocolors": "^1.1.1",
